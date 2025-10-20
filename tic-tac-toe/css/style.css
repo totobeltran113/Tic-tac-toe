@@ -1,0 +1,21 @@
+input[type="button"] {
+    width: 120px;
+    height: 120px;
+    font-size: 100px;
+}
+td:nth-child(1), td:nth-child(2) {
+    border-right: 5px solid black;
+}
+tr:nth-child(1) td, tr:nth-child(2) td {
+    border-bottom: 5px solid black;
+}
+table {
+    border-collapse: collapse;
+    position: relative;
+}
+.linea-ganadora {
+    position: absolute;
+    background: black;
+    z-index: 10;
+    border-radius: 5px;
+}
